@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ResumeAnalyser.API/ResumeAnalyser.API.csproj" />
+  <Project Path="ResumeAnalyzer.Domain/ResumeAnalyzer.Domain.csproj" />
+  <Project Path="ResumeAnalyzer.Infrastructure/ResumeAnalyzer.Infrastructure.csproj" Id="0664a994-1d38-4f6d-8ebf-4bf3009cf525" />
+</Solution>
